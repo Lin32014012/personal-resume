@@ -9,17 +9,23 @@
 </head>
 <body>
 
-  <!-- ==================== Header ==================== -->
+  <!-- Header -->
   <header class="header">
-    <h1 class="header__name">林健豪</h1>
-    <p class="header__title">C++ 后端开发 · 2027届</p>
-    <div class="header__meta">
-      <span><span class="icon">🏫</span> 广州华商学院</span>
-      <span><span class="icon">🎓</span> 成绩排名：5%~20%</span>
+    <div class="header__content">
+      <h1 class="header__name">林健豪</h1>
+      <p class="header__title">C++ 后端开发 · 2027届</p>
+      <div class="header__meta">
+        <span>广州华商学院</span>
+        <span>成绩排名：5%~20%</span>
+      </div>
+      <div class="header__actions">
+        <a class="btn btn--primary" href="#projects">查看项目</a>
+        <a class="btn btn--outline" href="https://github.com/Lin32014012/SmartParking" target="_blank" rel="noopener noreferrer" aria-label="访问 GitHub 项目仓库">GitHub</a>
+      </div>
     </div>
   </header>
 
-  <!-- ==================== Navigation ==================== -->
+  <!-- Navigation -->
   <nav class="nav" role="navigation" aria-label="主导航">
     <button class="nav__toggle" aria-expanded="false" aria-label="展开导航">☰</button>
     <div class="nav__inner">
@@ -31,22 +37,22 @@
     </div>
   </nav>
 
-  <!-- ==================== Main Content ==================== -->
+  <!-- Main Content -->
   <main class="main">
 
     <!-- 个人简介 -->
     <section class="section" id="about">
-      <h2 class="section__title"><span class="icon">👤</span> 个人简介</h2>
+      <h2 class="section__title">个人简介</h2>
       <div class="card">
         <p class="about__text">
-          广州华商学院 2027 届本科在读，成绩排名 5%~20%。主修课程包括计算机操作系统、计算机网络、数据结构、云计算、计算机组成原理和 C 语言。专业技能：C++（熟练）、Linux（掌握）、MySQL（掌握）、Qt（一般）。具备独立完成 C++ 后端业务开发的能力，有停车场管理系统项目经验，涵盖并发状态机设计、OOP 多态架构、策略模式与 Qt GUI 可视化开发。期望从事 C++ 或后端开发方向的工作。
+          广州华商学院计算机科学与技术专业 2027 届本科生，成绩排名前 5%～20%。主要学习 C++、Linux、MySQL 与 Qt，具备面向对象设计、状态机、策略模式和 GUI 开发实践。有独立完成停车场管理系统项目的完整经验。求职方向为 C++ / 后端开发。
         </p>
       </div>
     </section>
 
     <!-- 教育经历 -->
     <section class="section" id="education">
-      <h2 class="section__title"><span class="icon">🎓</span> 教育经历</h2>
+      <h2 class="section__title">教育经历</h2>
       <div class="card">
         <div class="edu__header">
           <span class="edu__school">广州华商学院</span>
@@ -59,11 +65,11 @@
 
     <!-- 专业技能 -->
     <section class="section" id="skills">
-      <h2 class="section__title"><span class="icon">🛠️</span> 专业技能</h2>
+      <h2 class="section__title">专业技能</h2>
       <div class="skills-grid">
 
         <div class="skill-card">
-          <h3 class="skill-card__title">⚡ C++ — 熟练</h3>
+          <h3 class="skill-card__title">C++ — 熟练</h3>
           <div class="tags">
             <span class="tag">C++</span>
             <span class="tag">STL</span>
@@ -71,21 +77,22 @@
         </div>
 
         <div class="skill-card">
-          <h3 class="skill-card__title">🐧 Linux — 掌握</h3>
+          <h3 class="skill-card__title">Linux — 掌握</h3>
           <div class="tags">
             <span class="tag">Linux</span>
           </div>
         </div>
 
         <div class="skill-card">
-          <h3 class="skill-card__title">🗄️ MySQL — 掌握</h3>
+          <h3 class="skill-card__title">MySQL — 掌握</h3>
           <div class="tags">
             <span class="tag">MySQL</span>
           </div>
         </div>
 
         <div class="skill-card">
-          <h3 class="skill-card__title">🖥️ Qt — 一般</h3>
+          <h3 class="skill-card__title">Qt</h3>
+          <p class="skill-card__desc">具备基础使用和 GUI 开发经验</p>
           <div class="tags">
             <span class="tag">Qt</span>
           </div>
@@ -96,8 +103,8 @@
 
     <!-- 项目经历 -->
     <section class="section" id="projects">
-      <h2 class="section__title"><span class="icon">📂</span> 项目经历</h2>
-      <div class="card">
+      <h2 class="section__title">项目经历</h2>
+      <div class="card project-card">
         <div class="project__header">
           <span class="project__name">SmartParking — 智能停车场管理系统</span>
           <span class="project__type">2026.04 — 2026.06</span>
@@ -140,13 +147,13 @@
 
     <!-- 联系方式 -->
     <section class="section" id="contact">
-      <h2 class="section__title"><span class="icon">📬</span> 联系方式</h2>
+      <h2 class="section__title">联系方式</h2>
       <div class="contact-grid">
         <div class="contact-item">
-          <span class="contact-item__icon">💻</span>
+          <span class="contact-item__icon">GitHub</span>
           <div class="contact-item__info">
-            <div class="contact-item__label">GitHub</div>
-            <div class="contact-item__value"><a href="https://github.com/Lin32014012/SmartParking" target="_blank" rel="noopener">github.com/Lin32014012/SmartParking</a></div>
+            <div class="contact-item__label">项目仓库</div>
+            <div class="contact-item__value"><a href="https://github.com/Lin32014012/SmartParking" target="_blank" rel="noopener noreferrer">github.com/Lin32014012/SmartParking</a></div>
           </div>
         </div>
       </div>
@@ -154,7 +161,7 @@
 
   </main>
 
-  <!-- ==================== Footer ==================== -->
+  <!-- Footer -->
   <footer class="footer">
     <p>© 2026 林健豪 · 本页面仅用于求职展示，未经授权不得转载</p>
   </footer>
