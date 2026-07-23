@@ -1,0 +1,23 @@
+# Raw resumes (never commit)
+input/
+*.pdf
+*.doc
+*.docx
+
+# Temp
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+
+# Node
+node_modules/

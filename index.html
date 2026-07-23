@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="林健豪 — C++ 后端开发 · 2027届" />
+  <title>林健豪 — 个人简历</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ==================== Header ==================== -->
+  <header class="header">
+    <h1 class="header__name">林健豪</h1>
+    <p class="header__title">C++ 后端开发 · 2027届</p>
+    <div class="header__meta">
+      <span><span class="icon">🏫</span> 广州华商学院</span>
+      <span><span class="icon">🎓</span> 成绩排名：5%~20%</span>
+    </div>
+  </header>
+
+  <!-- ==================== Navigation ==================== -->
+  <nav class="nav" role="navigation" aria-label="主导航">
+    <button class="nav__toggle" aria-expanded="false" aria-label="展开导航">☰</button>
+    <div class="nav__inner">
+      <a class="nav__link active" href="#about">个人简介</a>
+      <a class="nav__link" href="#education">教育经历</a>
+      <a class="nav__link" href="#skills">专业技能</a>
+      <a class="nav__link" href="#projects">项目经历</a>
+      <a class="nav__link" href="#contact">联系方式</a>
+    </div>
+  </nav>
+
+  <!-- ==================== Main Content ==================== -->
+  <main class="main">
+
+    <!-- 个人简介 -->
+    <section class="section" id="about">
+      <h2 class="section__title"><span class="icon">👤</span> 个人简介</h2>
+      <div class="card">
+        <p class="about__text">
+          广州华商学院 2027 届本科在读，成绩排名 5%~20%。主修课程包括计算机操作系统、计算机网络、数据结构、云计算、计算机组成原理和 C 语言。专业技能：C++（熟练）、Linux（掌握）、MySQL（掌握）、Qt（一般）。具备独立完成 C++ 后端业务开发的能力，有停车场管理系统项目经验，涵盖并发状态机设计、OOP 多态架构、策略模式与 Qt GUI 可视化开发。期望从事 C++ 或后端开发方向的工作。
+        </p>
+      </div>
+    </section>
+
+    <!-- 教育经历 -->
+    <section class="section" id="education">
+      <h2 class="section__title"><span class="icon">🎓</span> 教育经历</h2>
+      <div class="card">
+        <div class="edu__header">
+          <span class="edu__school">广州华商学院</span>
+          <span class="edu__date">2027届</span>
+        </div>
+        <p class="edu__detail">成绩排名：5%~20%</p>
+        <p class="edu__detail">相关课程：计算机操作系统 / 计算机网络 / 数据结构 / 云计算 / 计算机组成原理 / C 语言</p>
+      </div>
+    </section>
+
+    <!-- 专业技能 -->
+    <section class="section" id="skills">
+      <h2 class="section__title"><span class="icon">🛠️</span> 专业技能</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3 class="skill-card__title">⚡ C++ — 熟练</h3>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">STL</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card__title">🐧 Linux — 掌握</h3>
+          <div class="tags">
+            <span class="tag">Linux</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card__title">🗄️ MySQL — 掌握</h3>
+          <div class="tags">
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card__title">🖥️ Qt — 一般</h3>
+          <div class="tags">
+            <span class="tag">Qt</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section class="section" id="projects">
+      <h2 class="section__title"><span class="icon">📂</span> 项目经历</h2>
+      <div class="card">
+        <div class="project__header">
+          <span class="project__name">SmartParking — 智能停车场管理系统</span>
+          <span class="project__type">2026.04 — 2026.06</span>
+        </div>
+        <p class="project__tech">C++ · STL · CMake · Qt · 设计 SpotManager 后端核心模块</p>
+        <p class="project__desc">
+          设计并开发了一套支持多车型、多车位类型的停车场管理系统，涵盖高并发车位分配、差异化计费、超时自动回收等核心业务，并基于 Qt 搭建图形化交互界面。
+        </p>
+
+        <h4 class="project__subtitle">核心职责与技术亮点</h4>
+        <ul class="project__list">
+          <li>并发安全与状态机设计：针对高并发场景下的车位重复分配问题，在 SpotManager 模块中设计三态状态机（Empty/Reserved/Occupied）。通过引入 2 分钟超时自动回收机制，有效避免了车位被异常锁死，保障了资源分配的原子性与安全性。</li>
+          <li>高可扩展的 OOP 架构：基于面向对象思想设计 Vehicle 和 ParkingSpot 抽象基类，利用 canFitVehicle() 虚函数实现多态匹配判断。该设计遵循开闭原则，新增车型或车位类型时仅需继承扩展，无需修改核心分配逻辑。</li>
+          <li>策略模式与泛型编程：针对小车、大车及摩托车的差异化计费需求，采用模板特化（Template Specialization）实现 RatePolicy 计费策略。同时封装泛型容器 EntityManager，内部基于 std::unordered_map 建立车牌到车位的高效索引。</li>
+          <li>内存安全与工程化构建：全面遵循 RAII（资源获取即初始化）原则，使用 std::unique_ptr 统一管理对象生命周期，彻底杜绝手动内存管理带来的泄漏风险。采用 CMake 进行模块化构建，模块间依赖清晰，支持独立编译与单元测试。</li>
+          <li>可视化交互实现：基于 Qt 框架搭建 GUI 层，实现了车位状态的实时渲染与用户交互操作，完整跑通了 3 种车型与 3 种车位的所有业务组合测试。</li>
+        </ul>
+
+        <h4 class="project__subtitle">项目成果</h4>
+        <ul class="project__list results">
+          <li>成功实现了从入场分配、动态计费到离场结算的完整业务闭环</li>
+          <li>系统在高并发测试下未出现资源竞争与重复分配问题</li>
+          <li>代码模块解耦度高，具备良好的可维护性与扩展性</li>
+        </ul>
+
+        <div class="tags">
+          <span class="tag">C++</span>
+          <span class="tag">STL</span>
+          <span class="tag">CMake</span>
+          <span class="tag">Qt</span>
+          <span class="tag">OOP</span>
+          <span class="tag">多态</span>
+          <span class="tag">模板特化</span>
+          <span class="tag">状态机</span>
+          <span class="tag">RAII</span>
+          <span class="tag">策略模式</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="section" id="contact">
+      <h2 class="section__title"><span class="icon">📬</span> 联系方式</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-item__icon">💻</span>
+          <div class="contact-item__info">
+            <div class="contact-item__label">GitHub</div>
+            <div class="contact-item__value"><a href="https://github.com/Lin32014012/SmartParking" target="_blank" rel="noopener">github.com/Lin32014012/SmartParking</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== Footer ==================== -->
+  <footer class="footer">
+    <p>© 2026 林健豪 · 本页面仅用于求职展示，未经授权不得转载</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" aria-label="回到顶部">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
